@@ -10,6 +10,11 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.63e390c — 2026-11-29
+- New 🔐 Security tab on the bot's page: secure your bot so only your own browsers can open it over the cloud — not even a hacked cloud server could. Each browser holds a key that can't be copied out of it.
+- To secure it: on the bot's Wi-Fi, open its page → 🔐 Security → Secure this bot. The cloud site makes this browser's key, then you come back to the bot's page to finish. Add up to 4 browsers, and remove them there too.
+- A secured bot refuses every other cloud session — including people you shared it with and shared or public controls. The bot's own pages on your Wi-Fi always work.
+
 ## 1.0.7.dbede4f — 2026-11-29
 - Autofocus cameras (OV5640 autofocus modules such as the FD5640): the camera now focuses by itself, and full-size photos focus before they are taken. Other cameras work exactly as before.
 - Camera page (/cam) → ⚙ → Camera: an Autofocus switch, a 🎯 Focus now button and a live "✓ sharp / focusing…" status. Off: the lens stays where it is, and Focus now focuses once. The setting is saved on the bot.
