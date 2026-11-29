@@ -10,6 +10,12 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.d6a9bdc — 2026-11-29
+- New 🛡️ Limits tab on the bot's page: rules for what the cloud may do with each pin — a servo's range and top speed, a motor's run time and power, which switches may be turned on. Only the bot's own page can set or delete them.
+- With limits on, the bot checks every command from the cloud: a servo moving too fast is slowed down, a move past a limit stops at it, and anything else outside the rules is refused and listed on the Limits tab.
+- While limits are on, the cloud can't change the bot's setup (pins, power settings, Wi-Fi, updates, restart, startup program). Stop and camera settings always work.
+- Safer cloud sessions: a page can no longer give itself more access to the bot than you shared.
+
 ## 1.0.7.f6c3386 — 2026-11-28
 - Camera page: tap to move, the info header and the focus and home buttons are now on by default, and the settings open only when you tap ⚙.
 
