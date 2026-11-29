@@ -10,6 +10,12 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.dbede4f — 2026-11-29
+- Autofocus cameras (OV5640 autofocus modules such as the FD5640): the camera now focuses by itself, and full-size photos focus before they are taken. Other cameras work exactly as before.
+- Camera page (/cam) → ⚙ → Camera: an Autofocus switch, a 🎯 Focus now button and a live "✓ sharp / focusing…" status. Off: the lens stays where it is, and Focus now focuses once. The setting is saved on the bot.
+- The bot's Info tab shows whether its camera has autofocus.
+- OV5640 camera without a focus motor? Switch Autofocus off — full-size photos are then quicker.
+
 ## 1.0.7.d6a9bdc — 2026-11-29
 - New 🛡️ Limits tab on the bot's page: rules for what the cloud may do with each pin — a servo's range and top speed, a motor's run time and power, which switches may be turned on. Only the bot's own page can set or delete them.
 - With limits on, the bot checks every command from the cloud: a servo moving too fast is slowed down, a move past a limit stops at it, and anything else outside the rules is refused and listed on the Limits tab.
