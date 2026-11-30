@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.6219884 — 2026-11-30
+- All cameras: fixed the live video stopping after a photo when the bot was low on memory.
+- Autofocus cameras (OV5640 modules): 🎯 Focus now now shows its real result — "✓ sharp" or "no clear sharp point". The "Focus command … not taken" line in the start-up log was a false alarm and is gone.
+- New on the camera page (/cam → ⚙ → Camera) for autofocus cameras: 🔬 Test the lens moves the lens from far to near and back (about 10 s) and says whether it really moves. First point the camera at a printed page about 30 cm away and keep still.
+- Good to know: with Autofocus on, the camera focuses again when the brightness or colours in the picture change — not when only the distance changes. Use 🎯 Focus now for that.
+- Full-size photos on autofocus cameras now use the focus of the live video.
+- The log no longer fills up while the camera page is open. Also fixed a rare case where the bot could restart while a lost camera was starting again.
+
 ## 1.0.7.63e390c — 2026-11-29
 - New 🔐 Security tab on the bot's page: secure your bot so only your own browsers can open it over the cloud — not even a hacked cloud server could. Each browser holds a key that can't be copied out of it.
 - To secure it: on the bot's Wi-Fi, open its page → 🔐 Security → Secure this bot. The cloud site makes this browser's key, then you come back to the bot's page to finish. Add up to 4 browsers, and remove them there too.
