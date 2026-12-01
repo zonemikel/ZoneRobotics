@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.739c947 — 2026-12-01
+- Fixed: if the camera stopped while the bot was low on memory, it couldn't start again until you restarted the bot. The bot now keeps the memory its camera needs.
+- Fixed a rare stuck camera connection that also needed a restart.
+- If the camera isn't running, the bot now says why: on its page (ℹ️ Info → 📷 Camera → Why) and on the cloud camera page and Control Creator.
+- Autofocus cameras (OV5640): the bot now checks if the camera has a separate focus-motor chip. 🔬 Test the lens shows the result if the picture doesn't change. Use a printed page 10–15 cm away.
+- The Info page no longer says "Autofocus on" while the camera is off.
+
 ## 1.0.7.6219884 — 2026-11-30
 - All cameras: fixed the live video stopping after a photo when the bot was low on memory.
 - Autofocus cameras (OV5640 modules): 🎯 Focus now now shows its real result — "✓ sharp" or "no clear sharp point". The "Focus command … not taken" line in the start-up log was a false alarm and is gone.
