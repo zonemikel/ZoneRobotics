@@ -10,6 +10,12 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.93d375a — 2026-12-03
+- Autofocus cameras (OV5640): new Manual focus. Under Focus, pick Auto or Manual. In Manual you set the lens with a slider (0 = far, 727 = near) or − / +, and it stays there, also after photos and restarts. 🎯 Focus now in Manual finds the sharp point once and keeps it. Good for a camera that always looks at the same place, like a claw machine.
+- Manual focus is on the bot's camera page (/cam → ⚙ → Camera), on the cloud camera page and in the Control Creator's Camera Settings.
+- Camera page (/cam): the − / + buttons under Reverse tilt are now called Zoom. They run the bot's motor pins (for a zoom motor), not the camera's focus. Your saved choices stay.
+- If the camera doesn't take a new resolution or quality, the pages now say so instead of "ok".
+
 ## 1.0.7.739c947 — 2026-12-01
 - Fixed: if the camera stopped while the bot was low on memory, it couldn't start again until you restarted the bot. The bot now keeps the memory its camera needs.
 - Fixed a rare stuck camera connection that also needed a restart.
