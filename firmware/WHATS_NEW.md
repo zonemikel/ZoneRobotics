@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.451ef0d — 2026-12-04
+- New: Secure Local Mode. On the bot's page → 🔐 Security, slide "Enable Secure Local Mode" on, set a password and press Apply. After a short restart the bot's own pages only work over https, and every page asks for the password first. "Keep me signed in" remembers a browser for 30 days.
+- The bot makes its own certificate, so the browser warns the first time: click Advanced → Continue. To stop the warning on a device, install the bot's certificate (🔐 Security → "stop the browser warning"); its fingerprint is shown there to check.
+- Change the password or turn the mode off on the same card. Forgot the password? Hold the BOOT button for 3 s: that resets the bot, then you set up its Wi-Fi again.
+- While it's on, scripts on your Wi-Fi that use http:// or ws://…:81 (Python SDK, ROS 2 demo) can't connect. The cloud works as before.
+- 🔐 Security: confirming a browser key no longer shows the extra "Add this browser" and "Update now" buttons.
+
 ## 1.0.7.93d375a — 2026-12-03
 - Autofocus cameras (OV5640): new Manual focus. Under Focus, pick Auto or Manual. In Manual you set the lens with a slider (0 = far, 727 = near) or − / +, and it stays there, also after photos and restarts. 🎯 Focus now in Manual finds the sharp point once and keeps it. Good for a camera that always looks at the same place, like a claw machine.
 - Manual focus is on the bot's camera page (/cam → ⚙ → Camera), on the cloud camera page and in the Control Creator's Camera Settings.
