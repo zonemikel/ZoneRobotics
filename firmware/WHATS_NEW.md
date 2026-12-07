@@ -10,6 +10,12 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.2f8a08c — 2026-12-07
+- A new bot now starts with only the camera on. On its page → ℹ️ Info → 🔧 Components → ⚙ Enable / Disable, turn on the parts your bot has (MCP23008, PCA9685, Rangefinder, MPU6050, microSD), then press 🔄 Restart now.
+- Bots already in use keep their settings: this update doesn't switch anything off.
+- A factory reset (also holding BOOT for 3 s) now goes back to camera only too. If your bot uses a PCA9685 (tank, stepper, or servos and motors on its channels) or a microSD card, turn them on again afterwards.
+- The ZRCar doesn't use a PCA9685. On a car set up before, you can turn it off: that also stops the "PCA9685 not found" message in its start-up log.
+
 ## 1.0.7.451ef0d — 2026-12-04
 - New: Secure Local Mode. On the bot's page → 🔐 Security, slide "Enable Secure Local Mode" on, set a password and press Apply. After a short restart the bot's own pages only work over https, and every page asks for the password first. "Keep me signed in" remembers a browser for 30 days.
 - The bot makes its own certificate, so the browser warns the first time: click Advanced → Continue. To stop the warning on a device, install the bot's certificate (🔐 Security → "stop the browser warning"); its fingerprint is shown there to check.
