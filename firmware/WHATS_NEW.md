@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.5464b2f — 2026-12-08
+- New: faces on the 12 RGB LEDs of the front board (3 rows of 4). On the bot's /car or /tank page → 🌈 RGB → Faces, tap a face (happy, wink, love, sleepy, robot, ghost, cat, pumpkin and more), or type a few letters (A–Z) and press Show. Tick "In the colour above" to show them in the colour of the sliders.
+- First time: ⚙ Settings → 🌈 RGB LED → Show F. If the F looks mirrored, upside down or scrambled, tick the boxes next to it until it's right. The bot remembers it.
+- Status faces (same place, off until you tick them): a blue spinner while the bot looks for its Wi-Fi, a red ✗ when the Wi-Fi is lost, ✓ and a smile when someone connects, and arrows while the car or tank drives. You can also pick a resting face that shows when nothing else does.
+- New blocks Show Face, Show Text and Draw Pattern in the Programmer and in /blocks, each with an example. They also run in programs saved on the bot (⭐ Save to ESP) and on Program Buttons in your custom controls (/viewer).
+- In the cloud, the Control Creator's RGB control gets a 🙂 Faces tab, and the cloud Programmer gets the same blocks.
+- Faces are made for the 12-LED front board: on a bot with fewer RGB LEDs they don't show properly yet.
+
 ## 1.0.7.5c38845 — 2026-12-08
 - Camera page (/cam → ⚙ → Camera): with Auto gain or Auto exposure on, you can now click or drag the Gain or Exposure slider. Auto turns off by itself and the slider stays where you put it, so there's no need to untick Auto first.
 - The cloud camera page and the Control Creator's Camera Settings work the same way.
