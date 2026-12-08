@@ -10,6 +10,10 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.5c38845 — 2026-12-08
+- Camera page (/cam → ⚙ → Camera): with Auto gain or Auto exposure on, you can now click or drag the Gain or Exposure slider. Auto turns off by itself and the slider stays where you put it, so there's no need to untick Auto first.
+- The cloud camera page and the Control Creator's Camera Settings work the same way.
+
 ## 1.0.7.f44c950 — 2026-12-08
 - Fixed: a brand-new bot flashed with the Flash Download Tool could still start with MCP23008, PCA9685 and microSD on: data its factory demo firmware left behind made it look like a bot already in use. It now starts with only the camera on.
 - Bots already in use keep their settings, as before.
