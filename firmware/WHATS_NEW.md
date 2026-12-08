@@ -10,6 +10,11 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.f44c950 — 2026-12-08
+- Fixed: a brand-new bot flashed with the Flash Download Tool could still start with MCP23008, PCA9685 and microSD on: data its factory demo firmware left behind made it look like a bot already in use. It now starts with only the camera on.
+- Bots already in use keep their settings, as before.
+- A bot that already got those parts switched on this way keeps them: turn them off on its page (ℹ️ Info → 🔧 Components → ⚙ Enable / Disable), then press 🔄 Restart now.
+
 ## 1.0.7.2f8a08c — 2026-12-07
 - A new bot now starts with only the camera on. On its page → ℹ️ Info → 🔧 Components → ⚙ Enable / Disable, turn on the parts your bot has (MCP23008, PCA9685, Rangefinder, MPU6050, microSD), then press 🔄 Restart now.
 - Bots already in use keep their settings: this update doesn't switch anything off.
