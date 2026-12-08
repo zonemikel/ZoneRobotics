@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.d91c19f — 2026-12-08
+- New: drive your bot with a Wii Nunchuk plugged into its expansion port (GND, 3V3, SDA, SCL). Turn it on once: on the bot's page → ℹ️ Info → 🔧 Components → ⚙ Enable / Disable → 🎮 Wired controller, then press 🔄 Restart now. After that you can plug the Nunchuk in or out at any time. The Wired controller row shows ✅ Connected when the bot sees it.
+- Car (the start mode): push the stick to drive and steer. Z and C move the tilt servo (pin 4) up and down.
+- Claw: the stick moves the pan servo (pin 3) and the tilt servo (pin 4). Hold Z or C to run the motor on pins 43/44 forward or back.
+- Tank: the stick drives the left and right treads (the PCA9685 must be on). Z and C move the tilt servo.
+- To change the mode: hold the stick down and press Z and C while the bot starts, or while you plug the Nunchuk in, until the lights turn dim white. Let go. Press Z to pick a colour on the top row (blue = car, green = claw, red = tank), then C to save it: it blinks 3 times. You can also pick the mode in the Wired controller row on the Info page.
+- The Nunchuk and people on the web can drive at the same time. Classic Controllers and fight pads aren't supported yet.
+
 ## 1.0.7.5464b2f — 2026-12-08
 - New: faces on the 12 RGB LEDs of the front board (3 rows of 4). On the bot's /car or /tank page → 🌈 RGB → Faces, tap a face (happy, wink, love, sleepy, robot, ghost, cat, pumpkin and more), or type a few letters (A–Z) and press Show. Tick "In the colour above" to show them in the colour of the sliders.
 - First time: ⚙ Settings → 🌈 RGB LED → Show F. If the F looks mirrored, upside down or scrambled, tick the boxes next to it until it's right. The bot remembers it.
