@@ -10,6 +10,12 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.e9208f9 — 2026-12-08
+- Faces now work on any set of RGB LEDs, not only the 12-LED front board. On the bot's /car or /tank page → ⚙ Settings → 🌈 RGB LED → LED grid, type how many rows and columns your LEDs make (1–16 each). 3 rows × 4 columns is the front board and stays the default; for 3 LEDs in a row, type 1 × 3. The bot remembers it.
+- The faces, letters and arrows are fitted to your grid, so on a small grid they're simpler. On 3 LEDs in a row, the happy face shows two eyes that blink, and the arrows and the Wi-Fi spinner run along the row. Letters need more than one row to read.
+- Press Show F to check the wiring. On 3 LEDs in a row the two on the left should light (in a column, the top two). If the other end lights up, tick Mirror (Upside down for a column).
+- Draw Pattern in the Programmer takes a picture of any size, with / between the rows: grid=#.# lights the two ends of 3 LEDs. Pictures made for the front board still work. In /blocks, the drawing block gets one box for each LED of your bot.
+
 ## 1.0.7.d91c19f — 2026-12-08
 - New: drive your bot with a Wii Nunchuk plugged into its expansion port (GND, 3V3, SDA, SCL). Turn it on once: on the bot's page → ℹ️ Info → 🔧 Components → ⚙ Enable / Disable → 🎮 Wired controller, then press 🔄 Restart now. After that you can plug the Nunchuk in or out at any time. The Wired controller row shows ✅ Connected when the bot sees it.
 - Car (the start mode): push the stick to drive and steer. Z and C move the tilt servo (pin 4) up and down.
