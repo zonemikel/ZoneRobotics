@@ -10,6 +10,11 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.441fbf9 — 2026-12-09
+- Faces on the front board now show the right way round without ticking anything. The board's LED 1 is at the bottom left, so Upside down + Zig-zag is now the default (⚙ Settings → 🌈 RGB LED). Boxes you ticked before go back to this once; if your LEDs are wired differently, press Show F and tick them again.
+- New: a Brightness slider next to Show F. It and the ☀ slider in the RGB panel show the bot's real brightness, and when you let go the bot keeps it, also after a restart. Unless you change it, the bot starts at 40 (of 255) as before.
+- The Wii Nunchuk mode picker now lights the real top row of the front board.
+
 ## 1.0.7.e9208f9 — 2026-12-08
 - Faces now work on any set of RGB LEDs, not only the 12-LED front board. On the bot's /car or /tank page → ⚙ Settings → 🌈 RGB LED → LED grid, type how many rows and columns your LEDs make (1–16 each). 3 rows × 4 columns is the front board and stays the default; for 3 LEDs in a row, type 1 × 3. The bot remembers it.
 - The faces, letters and arrows are fitted to your grid, so on a small grid they're simpler. On 3 LEDs in a row, the happy face shows two eyes that blink, and the arrows and the Wi-Fi spinner run along the row. Letters need more than one row to read.
