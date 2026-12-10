@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.6f9aa79 — 2026-12-10
+- New: a tank can drive its tracks with two continuous-rotation servos instead of DC motors, with no PCA9685 board. On the bot's Tank page (/tank) → ⚙ Settings → 🛞 Tracks, set "Driven by" to Continuous-rotation servos. The left track uses GPIO 3 and the right track GPIO 4 (the pan and tilt pins) unless you change them. The drive buttons, the Power slider, auto-stop, programs and the Nunchuk's stick drive them just like DC tracks.
+- Each track has its own stop point, 85° to start with. If a track creeps when it should stand still, tap − or + (half a degree at a time) until it stops. Tick Reverse if a track runs the wrong way. If the top half of the Power slider all feels like the same speed, lower "Full speed at". The bot keeps these settings.
+- Tilt is off while servos drive the tracks. The tilt slider, Q / E and the gamepad's tilt are off on /tank, and pan / tilt, servo commands and car steering on those two pins are refused with the reason.
+- Only the bot's admins can change the track settings. With 🛡️ Limits on, each servo track is checked as a motor on its GPIO.
+- Fixed: detaching a servo now really lets go of its pin. Before, the next servo given the same channel moved the old pin too.
+
 ## 1.0.7.0986141 — 2026-12-10
 - New: a 💡 LEDs page for the front LEDs (on the bot's page → ℹ️ Info → 💡 LEDs). It shows a numbered drawing of the board, checks the wiring with Show F and says in plain words if the picture comes out upside down, mirrored or scrambled, and has the faces, letters, colours, effects and status faces in one place. The wiring and status-face settings moved there from /car and /tank.
 - New: draw your own faces and keep them on the bot. On the 💡 LEDs page → 🎨 Draw your own, paint the boxes, give it a name and press 💾 Save on the bot (up to 24 drawings). They show under 🎨 My drawings on /car and /tank and in the Control Creator's Faces tab: tap one to show it, ✎ to change it, ✕ to delete it. The Programmer's Show Face step lists them too.
