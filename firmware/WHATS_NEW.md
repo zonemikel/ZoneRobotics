@@ -10,6 +10,9 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.2392418 — 2026-12-10
+- The JPEG quality slider on the bot's 🎛️ Custom page (/viewer) now goes the same way as the other pages: right for a better picture, left for smaller frames that move faster. The number next to it is still the camera's own (10 = best, 63 = smallest). The Control Creator's Camera Settings slider on the cloud site is flipped the same way.
+
 ## 1.0.7.2cdc656 — 2026-12-10
 - Secure Local Mode: once you've signed in, the bot's other pages (Car, Tank, Camera and the rest) open without asking for the password again. The buttons on the ℹ️ Info page used to open the bot by its IP address, which your browser treats as a different site, so it didn't send your sign-in.
 - Coming to the bot from another site (the cloud dashboard, a bookmark) now shows "Checking your sign-in…" for a moment instead of flashing the password box, then goes straight on to the page you wanted.
