@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.0986141 — 2026-12-10
+- New: a 💡 LEDs page for the front LEDs (on the bot's page → ℹ️ Info → 💡 LEDs). It shows a numbered drawing of the board, checks the wiring with Show F and says in plain words if the picture comes out upside down, mirrored or scrambled, and has the faces, letters, colours, effects and status faces in one place. The wiring and status-face settings moved there from /car and /tank.
+- New: draw your own faces and keep them on the bot. On the 💡 LEDs page → 🎨 Draw your own, paint the boxes, give it a name and press 💾 Save on the bot (up to 24 drawings). They show under 🎨 My drawings on /car and /tank and in the Control Creator's Faces tab: tap one to show it, ✎ to change it, ✕ to delete it. The Programmer's Show Face step lists them too.
+- The LEDs are much less bright now: they never go over 10 (of 255) unless you raise the limit on the 💡 LEDs page. A bot starts at 6; if you had saved a brighter setting, it starts at 10.
+- Letters are blue unless you pick a colour, and some faces were redrawn to look more even (sad, creeper, love, surprised).
+- Only the bot's admins can save, change or delete its drawings, or change the brightness limit, the wiring and the status faces. People using a shared control (like the claw machines) or visiting a public bot can still show faces and drawings and change colours.
+- A saved program with a 🔁 Restart block can no longer trap the bot in a restart loop: if it restarts the bot 3 times in a row right after start-up, the bot stops starting it by itself. Save it again or clear it to turn it back on. The Programmer tells you when this has happened.
+
 ## 1.0.7.2392418 — 2026-12-10
 - The JPEG quality slider on the bot's 🎛️ Custom page (/viewer) now goes the same way as the other pages: right for a better picture, left for smaller frames that move faster. The number next to it is still the camera's own (10 = best, 63 = smallest). The Control Creator's Camera Settings slider on the cloud site is flipped the same way.
 
