@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.2cdc656 — 2026-12-10
+- Secure Local Mode: once you've signed in, the bot's other pages (Car, Tank, Camera and the rest) open without asking for the password again. The buttons on the ℹ️ Info page used to open the bot by its IP address, which your browser treats as a different site, so it didn't send your sign-in.
+- Coming to the bot from another site (the cloud dashboard, a bookmark) now shows "Checking your sign-in…" for a moment instead of flashing the password box, then goes straight on to the page you wanted.
+- Turning Secure Local Mode off now takes you back to http://yourbot.local by itself, instead of stopping on the sign-in page.
+- New: let someone else open your secured bot over the cloud from their own browser. On the bot's page → 🔐 Security → 👥 Add someone else's browser, send them the invite link. They make their key and send you back a key code: paste it there, check the Key ID with them, then share the bot with them on the cloud dashboard.
+- New: when you make a key on the cloud site you can tick Exportable. Then the key can be copied out of that browser later with the browser's developer tools. It's off unless you tick it; leave it off unless you need it.
+
 ## 1.0.7.441fbf9 — 2026-12-09
 - Faces on the front board now show the right way round without ticking anything. The board's LED 1 is at the bottom left, so Upside down + Zig-zag is now the default (⚙ Settings → 🌈 RGB LED). Boxes you ticked before go back to this once; if your LEDs are wired differently, press Show F and tick them again.
 - New: a Brightness slider next to Show F. It and the ☀ slider in the RGB panel show the bot's real brightness, and when you let go the bot keeps it, also after a restart. Unless you change it, the bot starts at 40 (of 255) as before.
