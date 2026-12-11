@@ -10,6 +10,11 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.3e0fdb2 — 2026-12-11
+- New: a 🔋 status face for charging. When the bot lands on its charger or docking station, the front LEDs show a green battery filling up for a few seconds, and while it stays there the battery shows whenever nothing else is on the LEDs. It's one of the status faces, so they need to be on (💡 LEDs page → 🚦 Status faces). To keep your resting face on the charger instead, untick "🔋 The battery while it charges" there. The battery is in the face lists too, so you can show it yourself.
+- The bot now notices its charger within about 2 seconds instead of up to 30, so the ⚡ next to the battery and the battery face follow quickly. It goes by the battery voltage, the same as the ⚡: if the ⚡ shows while the bot sits on its dock, the battery face will too.
+- Tank page (/tank): the info strip at the top now scrolls on a phone, the same as on the Car page, so you can reach Battery, Temp and the rest. On a wide screen the chips wrap onto a second row. The Battery chip shows ⚡ while charging, as on /car.
+
 ## 1.0.7.a781e33 — 2026-12-11
 - New: your bot's own Wi-Fi, for a park or an event where there's no Wi-Fi to join. On the bot's page → 🔐 Security → 📶 The bot's own Wi-Fi, set a password of your own (8 to 63 letters, digits, spaces or ordinary symbols). From then on, when the bot starts and can't find its saved Wi-Fi, it opens a Wi-Fi named after the bot with that password. Join it and open http://192.168.4.1 for the bot's pages (no cloud while it's on).
 - It goes back to your Wi-Fi by itself: half a minute after it opens, and then every minute while nobody is connected to it, it looks for your Wi-Fi and restarts onto it when it's there. If a phone stays connected to the bot at home, press "Go back to my Wi-Fi now" on the same card, or switch the bot off and on.
