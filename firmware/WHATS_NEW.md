@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.a781e33 — 2026-12-11
+- New: your bot's own Wi-Fi, for a park or an event where there's no Wi-Fi to join. On the bot's page → 🔐 Security → 📶 The bot's own Wi-Fi, set a password of your own (8 to 63 letters, digits, spaces or ordinary symbols). From then on, when the bot starts and can't find its saved Wi-Fi, it opens a Wi-Fi named after the bot with that password. Join it and open http://192.168.4.1 for the bot's pages (no cloud while it's on).
+- It goes back to your Wi-Fi by itself: half a minute after it opens, and then every minute while nobody is connected to it, it looks for your Wi-Fi and restarts onto it when it's there. If a phone stays connected to the bot at home, press "Go back to my Wi-Fi now" on the same card, or switch the bot off and on.
+- Anyone who has that password can use and change the bot, the same as with the setup Wi-Fi. For a second lock, turn on Secure Local Mode on the same tab. Forgot the password? Press "Show the saved password" on the bot's page while you're on your Wi-Fi.
+- Without a password of your own nothing changes: the bot never opens a Wi-Fi with 12345678 by itself. A factory reset removes your password, and the setup Wi-Fi uses 12345678 again.
+- Fixed: scanning for Wi-Fi networks while the bot was already busy with its Wi-Fi could crash it. Now it says the bot's Wi-Fi is busy and to try again in a moment.
+
 ## 1.0.7.6f9aa79 — 2026-12-10
 - New: a tank can drive its tracks with two continuous-rotation servos instead of DC motors, with no PCA9685 board. On the bot's Tank page (/tank) → ⚙ Settings → 🛞 Tracks, set "Driven by" to Continuous-rotation servos. The left track uses GPIO 3 and the right track GPIO 4 (the pan and tilt pins) unless you change them. The drive buttons, the Power slider, auto-stop, programs and the Nunchuk's stick drive them just like DC tracks.
 - Each track has its own stop point, 85° to start with. If a track creeps when it should stand still, tap − or + (half a degree at a time) until it stops. Tick Reverse if a track runs the wrong way. If the top half of the Power slider all feels like the same speed, lower "Full speed at". The bot keeps these settings.
