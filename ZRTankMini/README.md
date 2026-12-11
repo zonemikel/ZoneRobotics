@@ -1,0 +1,22 @@
+# zrtankmini
+
+Compact tank build powered by two continuous rotation servos, a 3.7V 250mAh LiPo battery, and a ZRSense head unit (ESP32-S3 Sense on the ZRSense carrier board).
+
+## 3D Views
+
+![Isometric top view of zrtankmini](3d_view_iso.PNG)
+
+![Isometric bottom view of zrtankmini](3d_view_bottom_iso.PNG)
+
+## 3D Print Files
+
+- **`ZRTankMiniSTLs.zip`**: Archive containing the 3D-printable STL parts for the zrtankmini chassis and mounts.
+
+## Bill of Materials
+
+- 2x 3L axles with stop
+- 2x 2L pins
+- 2x 3L pins
+- 2x continuous rotation servos
+- 1x LP502030 3.7V 250mAh LiPo battery
+- 1x ZRSense head unit (ESP32-S3 Sense + ZRSense carrier board)
