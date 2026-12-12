@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.299753a — 2026-12-12
+- New on the Tank page (/tank): 📷 Cam, a button under the video with the same quick camera settings as on the Car page: resolution, quality, Night / Day / Normal and your own 👤 User preset.
+- Your browser remembers the resolution and quality you pick, and /car and /tank share them. If you already chose a higher resolution on /car, /tank now uses it too (before, it always started at 320×240).
+- The camera settings on /car no longer blur or darken the page, so you see each change in the video as you make it. The ToF sensor's settings on /car and /tank leave the page clear now too. On a phone held sideways, the camera settings open next to the video instead of on top of it.
+- Phones and narrow windows: the ▲ button and the tilt degrees under the video on /car and /tank are no longer cut off.
+- Tank page on a phone held upright: the drive buttons now fill the rest of the screen, so REV is always in sight, and the ToF tab uses the whole space too.
+- Fixed: on /car and /tank, the closed Settings panel left a shadow along the right edge of the page. On a phone it fell on the video.
+
 ## 1.0.7.e991913 — 2026-12-11
 - Autofocus is now something you switch on. Most OV5640 cameras have no focus motor, and on those the bot used to keep "focusing" with nothing to focus. Now it treats every camera as fixed-focus, shows no focus controls and leaves the lens alone, until the bot's owner ticks "Autofocus camera": on the bot's /cam page it's at the end of the Camera section, on the cloud camera page it's in the 🎯 Focus card. The focus controls appear once it's on.
 - Important if your camera has an autofocus module: after this update its autofocus is off. Tick "Autofocus camera" once and it works as before. Your manual lens number is kept. Not sure whether yours has one? Tick it and press 🔬 Test the lens.
