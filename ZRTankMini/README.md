@@ -20,3 +20,6 @@ Compact tank build powered by two continuous rotation servos, a 3.7V 250mAh LiPo
 - 2x continuous rotation servos
 - 1x LP502030 3.7V 250mAh LiPo battery
 - 1x ZRSense head unit (ESP32-S3 Sense + ZRSense carrier board)
+
+You can get the ZRSense and esp32s3 sense pre programmed and setup in a head unit for $50 from tindie, just set all the options to just get the "Assembled head unit flashed with ZROS" (last option), this is a great way to support our creations. You could also get the full ZRCar then build the ZRTankMini from the same parts. 
+https://www.tindie.com/products/zonerobotics/esp32s3-camera-streaming-video-lego-robot-zrcar/
