@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.647b027 — 2026-12-16
+- Wired controller: the mode picker now opens any time. Hold the stick down with Z and C for 1.5 s; whatever the bot drives stops at once. Let go, press Z until the top row shows your colour (blue Car, green Claw, red Tank), then C to save. Before, it only listened when the Nunchuk was found.
+- Wired controller: Claw is now the mode for a bot that never picked one. A mode you already picked on the Nunchuk or on the Info page stays. Using the Nunchuk on a car? Pick Car once.
+- 🤖 Auto picture is now in every camera setting: /car, /tank, /cam, /console and the viewer on the bot's own pages, plus the cloud camera and viewer pages. Pick 🤖 Auto and the bot picks the picture size and quality your connection really carries.
+- On Wi-Fi, Auto starts with the best picture and steps down within seconds when your Wi-Fi can't keep up, aiming for about 12 frames a second. After 15 seconds of smooth video it tries a better picture again.
+- While Auto is on, the Quality slider shows what the bot picked and is greyed out. Pick a size yourself to switch Auto off and get your own quality back.
+- Each page remembers 🤖 Auto and asks for it again when it reconnects. While someone watches through the cloud, the cloud video's Auto picks the picture. If that session starts with a fixed picture, Auto goes off, and /car, /tank and /cam offer to switch it back on.
+
 ## 1.0.7.e6aa0d8 — 2026-12-16
 - Safe servo homing: when the bot starts, its servos no longer jump to their first position at full speed. The bot remembers where each servo was left, even after a power cut, and walks it there slowly (pan / tilt back to 90°). On by default; the switch is on the bot's page → ℹ️ Info → 🦾 Servos.
 - New for the cloud video: 🤖 Auto. Pick it as the resolution in the Control Creator's camera settings and the bot chooses the picture size and JPEG quality from what your internet really carries, aiming for about 8 frames a second. Choosing a size or quality yourself turns Auto off.
