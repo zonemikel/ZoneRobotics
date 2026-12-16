@@ -10,6 +10,14 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.1eeac6f — 2026-12-16
+- Status faces are now on from the start, so the front LEDs show what the bot is doing right away. A bot where someone already saved an LED setting keeps what it had: turn them on or off on the 💡 LEDs page → 🚦 Status faces.
+- The Wi-Fi faces (the blue and purple spinners, the red ✗ while the Wi-Fi stays lost) and the charging battery now only show while nothing else is on the LEDs. They no longer cover a face, drawing, colour or effect you put up, or LEDs you turned off.
+- In Wi-Fi setup (the bot's own hotspot), the purple spinner also waits while a Nunchuk is plugged in, so you see the Nunchuk's mode picker. When the picker is done, the LEDs go back to your resting face or the status faces instead of going dark.
+- Steering arrows: ⬅ and ➡ now also show while the car stands with its wheels turned, like when the Nunchuk's stick is pushed straight to the side, for up to 10 seconds after the wheels last move. Before, the green battery showed there when the bot was on USB.
+- The quick ones still pop up over anything, then go: a red ✗ for 3 seconds when the Wi-Fi is lost, ✓ and a smile when someone connects, the battery for a few seconds when the bot lands on its charger, and the arrows while it drives.
+- The LEDs' start-up blink now also runs with status faces on, and it ends on your resting face or the status faces instead of dark.
+
 ## 1.0.7.299753a — 2026-12-12
 - New on the Tank page (/tank): 📷 Cam, a button under the video with the same quick camera settings as on the Car page: resolution, quality, Night / Day / Normal and your own 👤 User preset.
 - Your browser remembers the resolution and quality you pick, and /car and /tank share them. If you already chose a higher resolution on /car, /tank now uses it too (before, it always started at 320×240).
