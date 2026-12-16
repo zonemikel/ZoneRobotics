@@ -10,6 +10,16 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.e6aa0d8 — 2026-12-16
+- Safe servo homing: when the bot starts, its servos no longer jump to their first position at full speed. The bot remembers where each servo was left, even after a power cut, and walks it there slowly (pan / tilt back to 90°). On by default; the switch is on the bot's page → ℹ️ Info → 🦾 Servos.
+- New for the cloud video: 🤖 Auto. Pick it as the resolution in the Control Creator's camera settings and the bot chooses the picture size and JPEG quality from what your internet really carries, aiming for about 8 frames a second. Choosing a size or quality yourself turns Auto off.
+- When the internet is slow, the bot still makes the cloud video smaller to keep it moving, but now it tells you. The Control Creator's camera settings show what the bot really sends (like "📶 Bot sends q35, your setting q25"), and ↺ My setting puts yours back.
+- Fixed: a quality or resolution change made while the cloud video was busy could be undone by the bot for the rest of the session. Your choice now always wins.
+- New in the Control Creator: Camera Mode buttons (📺 Special) for your layouts. Use the ready-made Smooth, Sharp or Auto, or your own size, quality and look, with your own button text and hint. Players of a shared control can tap them too.
+- The bot's owner can now choose the picture every cloud session starts with: set it up in the Control Creator's camera settings and tick 🎬 Start every session with this. Handy on a claw machine, where every turn is a new session. Otherwise sessions start at CIF, quality 25, as before.
+- The video stats box in the Control Creator now also shows KB/s, KB per picture and the picture's size, so you can see what your connection carries.
+- Day look: the picture no longer looks washed out. Day now puts the camera's exposure target back to normal.
+
 ## 1.0.7.1eeac6f — 2026-12-16
 - Status faces are now on from the start, so the front LEDs show what the bot is doing right away. A bot where someone already saved an LED setting keeps what it had: turn them on or off on the 💡 LEDs page → 🚦 Status faces.
 - The Wi-Fi faces (the blue and purple spinners, the red ✗ while the Wi-Fi stays lost) and the charging battery now only show while nothing else is on the LEDs. They no longer cover a face, drawing, colour or effect you put up, or LEDs you turned off.
