@@ -10,7 +10,8 @@ Compact tank build powered by two continuous rotation servos, a 3.7V 250mAh LiPo
 
 ## 3D Print Files
 
-- **`ZRTankMiniSTLs.zip`**: Archive containing the 3D-printable STL parts for the zrtankmini chassis and mounts.
+- **`ZRTankMini)001.zip`**: Archive containing the 3D-printable STL parts for the zrtankmini chassis and mounts.
+- NOTE: dont print the servo boxes, they are just there for show! 
 
 ## Bill of Materials
 
