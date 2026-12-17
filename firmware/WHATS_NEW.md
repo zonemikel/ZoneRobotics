@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.5e4ed1a — 2026-12-17
+- Nunchuk on a tank: holding the stick now keeps the tank driving. Until a page changed it, the tank stopped itself 100 ms after every command, so the LED arrows showed but the tracks only twitched. Each Nunchuk move now carries its own 1 s stop time.
+- Nunchuk Reverse driving / Reverse steering: Car and Tank each have their own pair, kept on the bot. /car and /tank share their ticks with the bot when they connect, and you can also set them on the main page under Info → Components → Wired controller.
+- Nunchuk Z and C can now do something else, the same in every mode: nothing, a GPIO on while held (off when you let go), a GPIO on / off, or the front LEDs white / back to normal. Pick them on the main page under Info → Components → Wired controller.
+- Holding stick down + Z + C for 1.5 s still opens the mode picker whatever Z and C are set to, and never fires their actions. A GPIO held on by Z or C turns off when you let go, open the picker or unplug the Nunchuk; one switched on stays on.
+- For programs and the Python API: tank raw now takes an optional "ms" (1 to 5000), that move's own stop time, the same as car raw already has.
+
 ## 1.0.7.9a566f6 — 2026-12-17
 - 🎬 Start every session with this now keeps the camera's look too: brightness, contrast, colour, exposure, gain and white balance. Press ☀️ Day (or set it your way), then 🎬, and every session starts like that instead of the bright built-in look. Saved before this update? Press 🎬 once more.
 - 💡 The LED pin and number of LEDs are now kept on the bot and used from every start. Only the bot's admins can change them; players on a shared control can still use the LEDs. /car, /tank, the viewer and the Control Creator use the bot's setup instead of pushing their own.
