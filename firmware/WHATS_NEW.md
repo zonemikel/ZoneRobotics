@@ -10,6 +10,17 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.9a566f6 — 2026-12-17
+- 🎬 Start every session with this now keeps the camera's look too: brightness, contrast, colour, exposure, gain and white balance. Press ☀️ Day (or set it your way), then 🎬, and every session starts like that instead of the bright built-in look. Saved before this update? Press 🎬 once more.
+- 💡 The LED pin and number of LEDs are now kept on the bot and used from every start. Only the bot's admins can change them; players on a shared control can still use the LEDs. /car, /tank, the viewer and the Control Creator use the bot's setup instead of pushing their own.
+- The bot now refuses an LED pin that can't drive LEDs (GPIO 0 is the BOOT button, plus the flash and USB pins) and more than 300 LEDs, and says why. When the bot refuses a command, the Control Creator now shows the bot's own reason.
+- Control Creator: the video numbers now sit in a thin strip just above the picture instead of covering it, at every rotation. The strip also shows which camera the bot has (CAM: OV2640, OV5640…), and so does Camera Settings.
+- Control Creator: the Toggle Switch shows its name and ON or OFF, and you can clear a button's label and type a new one without "Btn" jumping back in.
+- New 📤 Command Button in the Control Creator: put one or more commands (like in /console) on one button, with a pause between them, your own text, colour and key. Players can press it but not change it, and the bot's 🛡️ limits apply to each command.
+- Program Buttons load cloud programs reliably: the list no longer asks the cloud on every redraw, it shows once you're signed in, a failed load is tried again, and two Program Buttons on one layout each keep and run their own program.
+- Control Creator: a new 🎨 group with 📝 Text to tell players how to play, ⬛ Shape for boxes, circles, lines and arrows, and 🖼️ Image for a picture, plus 🌄 a picture behind the whole layout. Players see them, but their taps go straight through to the controls.
+- ⤓ Send to back / ⤒ Bring to front on every control. Pictures you pick are made small in your browser, and a layout too big for the cloud (over 500 KB) now says so when you save.
+
 ## 1.0.7.647b027 — 2026-12-16
 - Wired controller: the mode picker now opens any time. Hold the stick down with Z and C for 1.5 s; whatever the bot drives stops at once. Let go, press Z until the top row shows your colour (blue Car, green Claw, red Tank), then C to save. Before, it only listened when the Nunchuk was found.
 - Wired controller: Claw is now the mode for a bot that never picked one. A mode you already picked on the Nunchuk or on the Info page stays. Using the Nunchuk on a car? Pick Car once.
