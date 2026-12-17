@@ -10,6 +10,57 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.647b027 — 2026-12-16
+- Wired controller: the mode picker now opens any time. Hold the stick down with Z and C for 1.5 s; whatever the bot drives stops at once. Let go, press Z until the top row shows your colour (blue Car, green Claw, red Tank), then C to save. Before, it only listened when the Nunchuk was found.
+- Wired controller: Claw is now the mode for a bot that never picked one. A mode you already picked on the Nunchuk or on the Info page stays. Using the Nunchuk on a car? Pick Car once.
+- 🤖 Auto picture is now in every camera setting: /car, /tank, /cam, /console and the viewer on the bot's own pages, plus the cloud camera and viewer pages. Pick 🤖 Auto and the bot picks the picture size and quality your connection really carries.
+- On Wi-Fi, Auto starts with the best picture and steps down within seconds when your Wi-Fi can't keep up, aiming for about 12 frames a second. After 15 seconds of smooth video it tries a better picture again.
+- While Auto is on, the Quality slider shows what the bot picked and is greyed out. Pick a size yourself to switch Auto off and get your own quality back.
+- Each page remembers 🤖 Auto and asks for it again when it reconnects. While someone watches through the cloud, the cloud video's Auto picks the picture. If that session starts with a fixed picture, Auto goes off, and /car, /tank and /cam offer to switch it back on.
+
+## 1.0.7.e6aa0d8 — 2026-12-16
+- Safe servo homing: when the bot starts, its servos no longer jump to their first position at full speed. The bot remembers where each servo was left, even after a power cut, and walks it there slowly (pan / tilt back to 90°). On by default; the switch is on the bot's page → ℹ️ Info → 🦾 Servos.
+- New for the cloud video: 🤖 Auto. Pick it as the resolution in the Control Creator's camera settings and the bot chooses the picture size and JPEG quality from what your internet really carries, aiming for about 8 frames a second. Choosing a size or quality yourself turns Auto off.
+- When the internet is slow, the bot still makes the cloud video smaller to keep it moving, but now it tells you. The Control Creator's camera settings show what the bot really sends (like "📶 Bot sends q35, your setting q25"), and ↺ My setting puts yours back.
+- Fixed: a quality or resolution change made while the cloud video was busy could be undone by the bot for the rest of the session. Your choice now always wins.
+- New in the Control Creator: Camera Mode buttons (📺 Special) for your layouts. Use the ready-made Smooth, Sharp or Auto, or your own size, quality and look, with your own button text and hint. Players of a shared control can tap them too.
+- The bot's owner can now choose the picture every cloud session starts with: set it up in the Control Creator's camera settings and tick 🎬 Start every session with this. Handy on a claw machine, where every turn is a new session. Otherwise sessions start at CIF, quality 25, as before.
+- The video stats box in the Control Creator now also shows KB/s, KB per picture and the picture's size, so you can see what your connection carries.
+- Day look: the picture no longer looks washed out. Day now puts the camera's exposure target back to normal.
+
+## 1.0.7.1eeac6f — 2026-12-16
+- Status faces are now on from the start, so the front LEDs show what the bot is doing right away. A bot where someone already saved an LED setting keeps what it had: turn them on or off on the 💡 LEDs page → 🚦 Status faces.
+- The Wi-Fi faces (the blue and purple spinners, the red ✗ while the Wi-Fi stays lost) and the charging battery now only show while nothing else is on the LEDs. They no longer cover a face, drawing, colour or effect you put up, or LEDs you turned off.
+- In Wi-Fi setup (the bot's own hotspot), the purple spinner also waits while a Nunchuk is plugged in, so you see the Nunchuk's mode picker. When the picker is done, the LEDs go back to your resting face or the status faces instead of going dark.
+- Steering arrows: ⬅ and ➡ now also show while the car stands with its wheels turned, like when the Nunchuk's stick is pushed straight to the side, for up to 10 seconds after the wheels last move. Before, the green battery showed there when the bot was on USB.
+- The quick ones still pop up over anything, then go: a red ✗ for 3 seconds when the Wi-Fi is lost, ✓ and a smile when someone connects, the battery for a few seconds when the bot lands on its charger, and the arrows while it drives.
+- The LEDs' start-up blink now also runs with status faces on, and it ends on your resting face or the status faces instead of dark.
+
+## 1.0.7.299753a — 2026-12-12
+- New on the Tank page (/tank): 📷 Cam, a button under the video with the same quick camera settings as on the Car page: resolution, quality, Night / Day / Normal and your own 👤 User preset.
+- Your browser remembers the resolution and quality you pick, and /car and /tank share them. If you already chose a higher resolution on /car, /tank now uses it too (before, it always started at 320×240).
+- The camera settings on /car no longer blur or darken the page, so you see each change in the video as you make it. The ToF sensor's settings on /car and /tank leave the page clear now too. On a phone held sideways, the camera settings open next to the video instead of on top of it.
+- Phones and narrow windows: the ▲ button and the tilt degrees under the video on /car and /tank are no longer cut off.
+- Tank page on a phone held upright: the drive buttons now fill the rest of the screen, so REV is always in sight, and the ToF tab uses the whole space too.
+- Fixed: on /car and /tank, the closed Settings panel left a shadow along the right edge of the page. On a phone it fell on the video.
+
+## 1.0.7.e991913 — 2026-12-11
+- Autofocus is now something you switch on. Most OV5640 cameras have no focus motor, and on those the bot used to keep "focusing" with nothing to focus. Now it treats every camera as fixed-focus, shows no focus controls and leaves the lens alone, until the bot's owner ticks "Autofocus camera": on the bot's /cam page it's at the end of the Camera section, on the cloud camera page it's in the 🎯 Focus card. The focus controls appear once it's on.
+- Important if your camera has an autofocus module: after this update its autofocus is off. Tick "Autofocus camera" once and it works as before. Your manual lens number is kept. Not sure whether yours has one? Tick it and press 🔬 Test the lens.
+- New: little − and + buttons next to the Gain and Exposure sliders, for fine tuning: Gain moves 1 at a time, Exposure 10. A tap works just like moving the slider, so Auto turns off. They're on /cam, the cloud camera page, the Control Creator's camera settings, /viewer and /console.
+
+## 1.0.7.3e0fdb2 — 2026-12-11
+- New: a 🔋 status face for charging. When the bot lands on its charger or docking station, the front LEDs show a green battery filling up for a few seconds, and while it stays there the battery shows whenever nothing else is on the LEDs. It's one of the status faces, so they need to be on (💡 LEDs page → 🚦 Status faces). To keep your resting face on the charger instead, untick "🔋 The battery while it charges" there. The battery is in the face lists too, so you can show it yourself.
+- The bot now notices its charger within about 2 seconds instead of up to 30, so the ⚡ next to the battery and the battery face follow quickly. It goes by the battery voltage, the same as the ⚡: if the ⚡ shows while the bot sits on its dock, the battery face will too.
+- Tank page (/tank): the info strip at the top now scrolls on a phone, the same as on the Car page, so you can reach Battery, Temp and the rest. On a wide screen the chips wrap onto a second row. The Battery chip shows ⚡ while charging, as on /car.
+
+## 1.0.7.a781e33 — 2026-12-11
+- New: your bot's own Wi-Fi, for a park or an event where there's no Wi-Fi to join. On the bot's page → 🔐 Security → 📶 The bot's own Wi-Fi, set a password of your own (8 to 63 letters, digits, spaces or ordinary symbols). From then on, when the bot starts and can't find its saved Wi-Fi, it opens a Wi-Fi named after the bot with that password. Join it and open http://192.168.4.1 for the bot's pages (no cloud while it's on).
+- It goes back to your Wi-Fi by itself: half a minute after it opens, and then every minute while nobody is connected to it, it looks for your Wi-Fi and restarts onto it when it's there. If a phone stays connected to the bot at home, press "Go back to my Wi-Fi now" on the same card, or switch the bot off and on.
+- Anyone who has that password can use and change the bot, the same as with the setup Wi-Fi. For a second lock, turn on Secure Local Mode on the same tab. Forgot the password? Press "Show the saved password" on the bot's page while you're on your Wi-Fi.
+- Without a password of your own nothing changes: the bot never opens a Wi-Fi with 12345678 by itself. A factory reset removes your password, and the setup Wi-Fi uses 12345678 again.
+- Fixed: scanning for Wi-Fi networks while the bot was already busy with its Wi-Fi could crash it. Now it says the bot's Wi-Fi is busy and to try again in a moment.
+
 ## 1.0.7.6f9aa79 — 2026-12-10
 - New: a tank can drive its tracks with two continuous-rotation servos instead of DC motors, with no PCA9685 board. On the bot's Tank page (/tank) → ⚙ Settings → 🛞 Tracks, set "Driven by" to Continuous-rotation servos. The left track uses GPIO 3 and the right track GPIO 4 (the pan and tilt pins) unless you change them. The drive buttons, the Power slider, auto-stop, programs and the Nunchuk's stick drive them just like DC tracks.
 - Each track has its own stop point, 85° to start with. If a track creeps when it should stand still, tap − or + (half a degree at a time) until it stops. Tick Reverse if a track runs the wrong way. If the top half of the Power slider all feels like the same speed, lower "Full speed at". The bot keeps these settings.
