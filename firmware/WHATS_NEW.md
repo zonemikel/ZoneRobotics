@@ -10,6 +10,13 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.b6d8eee — 2026-12-18
+- 🔋 While it charges, the bot now shows an estimate of its battery, like a laptop: ⚡ ~65% and about how long to full (in the cloud too). It can't measure the battery on the charger, so it counts on from the last level it measured. Set the battery size and charge current in Info → 🔋 Battery.
+- 💡 On the charger the LEDs show the battery for a few seconds, then just one dim light: red, amber or green by how full it is, breathing while it charges and steady green when full — so the LEDs take almost nothing from the charger.
+- 🪫 The LEDs now warn when the battery is low (20% by default, set it in Info → 🔋 Battery): a red empty battery blinks for 3 seconds, then one red light blinks every 3 seconds while nothing else is showing. The new 🪫 box on the 💡 LEDs page turns it off.
+- ⚡ Switched on while already on its charger, the bot has no level to start from, so it shows ⚡ charging (no number) until even an empty battery would be full by then. A restart on the charger, an update say, carries on from its estimate.
+- 🧩 For programs: while the bot charges, $battery is the estimate, or -1 when the level isn't known yet.
+
 ## 1.0.7.5e4ed1a — 2026-12-17
 - Nunchuk on a tank: holding the stick now keeps the tank driving. Until a page changed it, the tank stopped itself 100 ms after every command, so the LED arrows showed but the tracks only twitched. Each Nunchuk move now carries its own 1 s stop time.
 - Nunchuk Reverse driving / Reverse steering: Car and Tank each have their own pair, kept on the bot. /car and /tank share their ticks with the bot when they connect, and you can also set them on the main page under Info → Components → Wired controller.
