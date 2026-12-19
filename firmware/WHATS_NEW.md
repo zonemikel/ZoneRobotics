@@ -10,6 +10,15 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.e82915d — 2026-12-19
+- 🗺️ New: a Map on /tank and /car (the ToF panel, 🗺️ Map). Your arena from above on a cm grid: walls, obstacles, the dock and the AprilTags, and a dot for the bot with its X, Y, heading, speed and the path it took. Set it up in ⚙ Map & bot or load a map file (JSON).
+- 🏷 AprilTags in the video tell the bot exactly where it is: put one on each wall and leave the white edge on. In between it goes by the MPU6050 (if there is one), by what moves in the picture and by how long its tracks ran. It learns the bot's real speed by itself.
+- 🏠 To the dock and 🚩 Drive to… on /tank: the bot drives there by itself, round everything on the map. ■ STOP, any drive button or key takes over at once, and it stops when the video or the connection is gone.
+- ⚠ The map says when the bot is stuck: its motors run, but nothing moves in the picture.
+- /tank: a held drive button now drives without pauses. Until now the bot stopped after 100 ms and waited for the next command, so it only drove two thirds of the time. It's quicker now: lower Power if it's too much.
+- For programs and the Python API: a tank's forward, backward, left and right take an optional "ms" (1 to 5000), that move's own stop time, the same as raw.
+- MPU6050: the heading follows a turn more exactly and no longer stands still in a smooth, wide curve. The chip now smooths at 10 Hz, so a short knock reads a bit lower on $accel_x, $accel_y and $accel_z.
+
 ## 1.0.7.b6d8eee — 2026-12-18
 - 🔋 While it charges, the bot now shows an estimate of its battery, like a laptop: ⚡ ~65% and about how long to full (in the cloud too). It can't measure the battery on the charger, so it counts on from the last level it measured. Set the battery size and charge current in Info → 🔋 Battery.
 - 💡 On the charger the LEDs show the battery for a few seconds, then just one dim light: red, amber or green by how full it is, breathing while it charges and steady green when full — so the LEDs take almost nothing from the charger.
