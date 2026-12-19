@@ -284,6 +284,59 @@ See [`examples/`](examples/) for runnable scripts:
 - [`examples/drive_wiggle.py`](examples/drive_wiggle.py) — drive a short pattern
 - [`examples/telemetry_monitor.py`](examples/telemetry_monitor.py) — stream telem to stdout
 - [`examples/room_scan.py`](examples/room_scan.py) — sweep the steering-geared laser rangefinder and polar-plot a 2D room map
+- [`examples/cloud_control.py`](examples/cloud_control.py) — drive one of your cloud controls (`zrcloud.py`), steered by its camera
+
+## Cloud controls (`zrcloud.py`)
+
+`zrsense.py` talks to a bot on your Wi-Fi. `zrcloud.py` works from anywhere,
+through the cloud: it uses the **controls on your account** — the ones you
+made in the Control Creator and the ones other people shared with you — the
+way the Control Creator page does, with an API key instead of a browser.
+
+A program can only do what the control's buttons do. Every button, slider,
+joystick… is an *action* with a name; the cloud turns an action into exactly
+the commands that widget sends and refuses everything else. Turns, time
+limits and cooldowns work like on the web page, and every session shows up in
+the bot owner's 📒 Activity.
+
+1. On the cloud site: **🕹️ Controls → 🐍 Python API → New key** (shown once).
+2. `python -m pip install websocket-client` (1.6.4 or newer).
+3. Keep the key out of code you share — put it in `ZR_API_KEY`.
+
+```python
+import zrcloud
+
+cloud = zrcloud.CloudClient()            # https://bot.zonerobotics.com:9000
+cloud.login()                            # the key from ZR_API_KEY (or login("zrk_…"))
+controls = cloud.listcontrols()          # yours, shared with you, public
+print(controls)
+
+with cloud.attachcontrol(controls[0]) as c:     # a Control, its id or its name
+    actions = c.listactions()            # ["D-Pad forward", "D-Pad left", "Speed", …]
+    print(actions.describe())            # what each one takes
+    c.sendaction("D-Pad forward", hold=1.0)     # held 1 s (default: a 0.25 s tap)
+    c.sendaction("Speed", 120)                  # a slider value in its range
+    if c.hasvideo():
+        jpeg = c.grabframe()             # the newest picture, JPEG bytes
+        img = c.grabframe(decode=True)   # or a numpy array (needs numpy + cv2 / Pillow)
+    print(c.telemetry())                 # battery, Wi-Fi, …
+```
+
+`sendaction()` raises `NotAllowed` for a name that isn't one of the control's
+actions and `BadValue` for a value it doesn't take; `attachcontrol()` raises
+`Busy`, `Cooldown` or `BotOffline` with the same reasons the web page gives.
+Commands go to the bot paced like the web page sends them, and a newer one
+for the same motor or pin replaces one still waiting — give a tap time to
+happen before the next (or use `hold=`).
+A Car / Tank `drive` or a joystick sent without `hold=` is kept until changed
+while your program keeps sending actions: after 8 s without one, it is let
+go and the motors stop (picture requests don't count, so a drive loop stopped
+at a breakpoint stops the bot; a `hold=` you asked for still runs to its end).
+A program that does nothing for 5 minutes is detached, so others get the bot.
+Revoking the key on the Controls page stops its programs within a few seconds.
+
+See [`examples/cloud_control.py`](examples/cloud_control.py) — it steers a
+control toward the light using its camera.
 
 ## Protocol reference
 
@@ -305,3 +358,4 @@ Everything the SDK does is a wrapper over these three frame types on
 The same protocol is served on the cloud path (`wss://…`) but that flow
 uses WebRTC data channels rather than a direct WebSocket; the SDK targets
 LAN mode only.
+For the cloud, use `zrcloud.py` — see [Cloud controls](#cloud-controls-zrcloudpy).
