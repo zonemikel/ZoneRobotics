@@ -10,6 +10,16 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.add41d4 — 2026-12-31
+- 🗺️ Map (#69): the bot no longer jumps from one place to another when it turns from tag to tag. That came from tags that are bigger on paper than the map says. The map now works out their real size by itself, and ⚙ Map & bot offers it on a "Use" button. Measuring the black square is still best.
+- 🗺️ Map: a press anywhere outside ⚙ Map & bot closes it, and what you were typing still counts. The numbers on the map keep their places, so the text no longer moves about.
+- 🗺️ Map: it notices sooner that the bot stands still, for example when it has run up against something. So 🏠 To the dock gets there more often.
+- MPU6050: the |a| number on /tank and /car was 100 times too big. It now shows about 1 g while the bot stands still.
+- 🛞 Servo tracks (#65): Now beside Full battery / Low battery also takes the stop points in use, so it no longer matters whether you press it before or after you set them. A number field left empty goes back to the bot's value; it used to count as 0.
+- 🛞 Servo tracks: ○ Servos off right after a stop, and a restart in the middle of a drive, now always send the stop signal first. Some servos keep turning without it.
+- Control Creator: new 🗺️ Minimap. Import a map file and everybody who uses the control sees where the bot is, with nothing on it to press. The file comes from the bot's Map (⚙ Map & bot → 💾 Save) or from the Playground (⬇ Export).
+- Control Creator: new 🧭 Gyro Ball: heading, pitch and roll in one, for bots with an MPU6050. And the line of numbers above the video stays put: SIGNAL going from 4 ms to 17 ms no longer shifts the rest.
+
 ## 1.0.7.14dc7dc — 2026-12-31
 - 🛞 Servo tracks (#65): a parked bot no longer creeps. The track servos get no signal from the start until someone drives, and none again 2 seconds after a stop. Any move turns them back on by itself: the pages, the cloud, programs and the Nunchuk. Set the time in /tank → ⚙ Settings → Tracks.
 - New ● Servos on / ○ Servos off button beside the drive controls on /tank: off stops the tracks and cuts their signal at once, on holds them at their stop points for a minute. Driving turns them on too.
