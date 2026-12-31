@@ -10,6 +10,9 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.edb2af9 — 2026-12-31
+- 🗺️ Map (#69): close to a plain wall with no tag in view, the map could think the bot had stopped. It then fell up to 9 cm behind until the next tag. It now keeps counting there.
+
 ## 1.0.7.add41d4 — 2026-12-31
 - 🗺️ Map (#69): the bot no longer jumps from one place to another when it turns from tag to tag. That came from tags that are bigger on paper than the map says. The map now works out their real size by itself, and ⚙ Map & bot offers it on a "Use" button. Measuring the black square is still best.
 - 🗺️ Map: a press anywhere outside ⚙ Map & bot closes it, and what you were typing still counts. The numbers on the map keep their places, so the text no longer moves about.
