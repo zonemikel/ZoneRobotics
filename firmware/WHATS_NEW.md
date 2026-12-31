@@ -10,6 +10,12 @@ on your Wi-Fi → **🔄 Update** → **Update from Server**.
      1.0.7.868c49c) and the date is the one in the file name; then "- " bullet
      points in plain language. Newest first. -->
 
+## 1.0.7.14dc7dc — 2026-12-31
+- 🛞 Servo tracks (#65): a parked bot no longer creeps. The track servos get no signal from the start until someone drives, and none again 2 seconds after a stop. Any move turns them back on by itself: the pages, the cloud, programs and the Nunchuk. Set the time in /tank → ⚙ Settings → Tracks.
+- New ● Servos on / ○ Servos off button beside the drive controls on /tank: off stops the tracks and cuts their signal at once, on holds them at their stop points for a minute. Driving turns them on too.
+- 🔋 The stop point can follow the battery: tick "Stop point follows the battery" and set the stop points for a full and for a low battery. The bot works out the ones in between from its voltage, and the page shows what it uses now.
+- For programs and the Python API: tank setTracks takes letGo, byBattery, stopLeftLow, stopRightLow, fullMv and lowMv, and the new tank action signal {"on": true or false} turns the track servos' signal on or off.
+
 ## 1.0.7.e82915d — 2026-12-19
 - 🗺️ New: a Map on /tank and /car (the ToF panel, 🗺️ Map). Your arena from above on a cm grid: walls, obstacles, the dock and the AprilTags, and a dot for the bot with its X, Y, heading, speed and the path it took. Set it up in ⚙ Map & bot or load a map file (JSON).
 - 🏷 AprilTags in the video tell the bot exactly where it is: put one on each wall and leave the white edge on. In between it goes by the MPU6050 (if there is one), by what moves in the picture and by how long its tracks ran. It learns the bot's real speed by itself.
